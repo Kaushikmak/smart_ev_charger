@@ -1,0 +1,7 @@
+# Duplicate/unmerged shard directories & MATLAB binary copies (kept locally)
+Data/simulated/*/shards/
+Data/simulated/**/*.mat
+
+# Simulink build cache
+slprj/
+*.asv
